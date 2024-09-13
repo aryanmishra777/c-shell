@@ -52,7 +52,7 @@ This project implements a custom shell in C, providing a rich set of features in
 - Signal handling (Ctrl+C, Ctrl+D, Ctrl+Z)
 - Custom configuration file (.myshrc) support
 - Networking capabilities: iMan (fetch man pages from the internet)
-- Bonus features: Neonate command, mk_hop and hop_seek functions
+- Bonus features: Neonate command
 
 ---
 
