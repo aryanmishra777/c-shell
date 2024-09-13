@@ -141,12 +141,12 @@ This project implements a custom shell in C, providing a rich set of features in
 
 1. Clone the repository:
 ```sh
-❯ git clone <repository_url>
+❯ git clone https://github.com/OSN-Monsoon-2024/mini-project-1-aryanmishra777.git
 ```
 
 2. Navigate to the project directory:
 ```sh
-❯ cd custom-shell
+❯ cd mini-project-1-aryanmishra777
 ```
 
 3. Compile the project:
